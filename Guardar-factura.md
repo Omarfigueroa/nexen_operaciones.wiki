@@ -22,3 +22,9 @@ archivo para la vista
 --- Ruta del archivo donde se manejo la vista
 
 -- include/ver_operacion.php
+
+***
+vista donde se visualiza el boton para guardar partida.
+![imagen_2024-05-21_095111493](https://github.com/Omarfigueroa/nexen_operaciones/assets/27518157/aed40658-4fe3-4eb2-a85f-9b9b78402bbd)
+
+
